@@ -1,0 +1,160 @@
+html, body {
+    width: 100%;
+    overflow-x: hidden; /* stop side scroll */
+}
+ body {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+.container {
+    display: flex;
+    height: 100vh; /* full height of the screen */
+}
+
+
+.left-box {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 30%;
+    align-items: flex-start;
+    justify-content: center;
+    margin-left: 40px;
+}
+
+.left-box h3 {
+    white-space: nowrap;
+    margin-bottom: 20px;
+    font-size: 15px;
+    margin-right: 350px;
+}
+.left-box img {
+    width:35%;
+    height: 90px;
+    margin-left: 70px;
+    margin-bottom: 30px;
+}
+
+/* .username {
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.password {
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+} */
+.input-group {
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.input-group input {
+    width: 120%;
+    height: 20px;
+    padding: 12px 45px 12px 12px; /* extra right padding for the icon */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.input-group i {
+    position: absolute;
+    padding-left: 335px ;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 16px;
+    pointer-events: none; /* icon won't block typing */
+}
+.signin-btn {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    background: #28a745;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.signin-btn:hover {
+    background: rgb(79, 59, 59);
+}
+
+.forgot {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+.right-box {
+    width: 70%;
+    background: #d0e6ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column; /* stack top to bottom */
+    }
+
+    .left-box, .right-box {
+        width: auto;  
+        height: auto;  /* adjust height naturally */
+    }
+    .input-group input {
+        width: auto;
+        box-sizing: border-box;
+    }
+
+    .signin-btn {
+        width: 50%;
+    }
+
+    .left-box img {
+        margin-right: 500px;
+    margin-bottom: 30px;
+    width: 20%;
+    height: 50px;
+
+    }
+
+    .left-box h3 {
+        margin-right: 40px;
+    }
+    .left-box form {
+        width: 100%; /* inputs stretch nicely */
+    }
+
+    .signin-btn {
+        width: 100%; /* make button same width as inputs */
+    }
+
+    .right-box img {
+        height: 250px;  /* smaller image on mobile */
+        object-fit: cover;
+    }
+}
