@@ -28,13 +28,14 @@ font-family: Arial, sans-serif;
     white-space: nowrap;
     margin-bottom: 20px;
     font-size: 15px;
-    margin-right: 350px;
+    margin-right: 0px;
 }
 .left-box img {
     width:35%;
     height: 90px;
     margin-left: 70px;
     margin-bottom: 30px;
+    margin: 0 auto 30px auto;
 }
 
 /* .username {
@@ -57,17 +58,18 @@ font-family: Arial, sans-serif;
     margin-bottom: 15px;
 }
 .input-group input {
-    width: 120%;
+    width: 100%;
     height: 20px;
     padding: 12px 45px 12px 12px; /* extra right padding for the icon */
     border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 16px;
+    box-sizing: border-box;
 }
 
 .input-group i {
     position: absolute;
-    padding-left: 335px ;
+    right: 12px;
     top: 50%;
     transform: translateY(-50%);
     color: #888;
@@ -118,43 +120,32 @@ font-family: Arial, sans-serif;
 
 @media (max-width: 600px) {
     .container {
-        flex-direction: column; /* stack top to bottom */
+        flex-direction: column; 
     }
 
     .left-box, .right-box {
-        width: auto;  
-        height: auto;  /* adjust height naturally */
+        width: 100%;  
+        height: auto;  
+        margin-left: 0; /* remove fixed left margin */
+        align-items: center;
     }
+
     .input-group input {
-        width: auto;
-        box-sizing: border-box;
+        width: 100%; 
     }
 
     .signin-btn {
-        width: 50%;
+        width: 100%; 
     }
 
     .left-box img {
-        margin-right: 500px;
-    margin-bottom: 30px;
-    width: 20%;
-    height: 50px;
-
-    }
-
-    .left-box h3 {
-        margin-right: 40px;
-    }
-    .left-box form {
-        width: 100%; /* inputs stretch nicely */
-    }
-
-    .signin-btn {
-        width: 100%; /* make button same width as inputs */
+        width: 120px; /* resize logo nicely */
+        height: auto;
+        margin: 0 auto 20px auto;
     }
 
     .right-box img {
-        height: 250px;  /* smaller image on mobile */
+        height: 200px;
         object-fit: cover;
     }
 }
